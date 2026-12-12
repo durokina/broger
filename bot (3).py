@@ -22,7 +22,8 @@ from dotenv import load_dotenv
 
 # --- Загрузка конфигурации ---
 load_dotenv()
-BOT_TOKEN = os.getenv("9129826059:AAFj6s5EXYPEesFkZ04EMwoQs8_7jMBHeyM")
+from dotenv import load_dotenv
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 ADMIN_ID = int(os.getenv("8356284598", 0))
 DB_PATH = "mcity_bot.db"
 
