@@ -26,7 +26,10 @@ from dotenv import load_dotenv
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 ADMIN_ID = int(os.getenv("8356284598", 0))
 DB_PATH = "mcity_bot.db"
-
+print("BOT_TOKEN найден:", bool(os.getenv("BOT_TOKEN")))
+print("Доступные переменные:", [
+    key for key in os.environ if "TOKEN" in key.upper()
+])
 # --- Инициализация ---
 logging.basicConfig(level=logging.INFO)
 bot = Bot(token=BOT_TOKEN, default=DefaultBotProperties(parse_mode=ParseMode.HTML))
